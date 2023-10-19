@@ -11,24 +11,6 @@
         <tr>
   </tbody> 
 
-<table border="1">
-    <tr>
-        <td>Coluna 1, Linha 1</td>
-        <td>Coluna 2, Linha 1</td>
-    </tr>
-    <tr>
-        <td>Coluna 1, Linha 2</td>
-        <td>Coluna 2, Linha 2</td>
-    </tr>
-    <!-- Aqui é onde usamos o atributo colspan -->
-    <tr>
-        <td colspan="2">Esta célula abrange duas colunas</td>
-    </tr>
-    <tr>
-        <td>Coluna 1, Linha 4</td>
-        <td>Coluna 2, Linha 4</td>
-    </tr>
-</table>
 
 
 
