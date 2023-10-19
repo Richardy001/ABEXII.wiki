@@ -3,7 +3,6 @@ ESCOLA POLITÉCNICA
 
 
 
-
                  ABEX II
 
 
