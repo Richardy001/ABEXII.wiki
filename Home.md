@@ -34,23 +34,28 @@ Alisson Souza Schreiner;
 Local e data: 
 Chapeco, 19.10.2023 
 
-
-#2.2 Requisitos funcionais
-
-##2.2.1 Diagramas de casos de uso (Modelo UML de Casos
-de Uso)
-Incluir todos os casos de uso que se pretende implementar
-em uma liberação. Pode-se incluir ainda: um certo caso de uso e
-seus relacionamentos, todos os casos de uso para um certo ator.
-
-##2.2.2 Fluxos dos casos de uso (Casos de Uso
-Expandidos e Diagramas de Atividades)
-o Pré-condições para a realização do caso de uso;
-o Fluxo principal do caso de uso (sucesso), descrito na forma de uma
-sequência de passos;
-o Fluxos alternativos do caso de uso;
-o Descrições mais formais, como diagramas de estado ou de atividade, se
-a complexidade do caso de uso exigir;
-o Observações.
-Introdução
-Projeto de software ABEXII
+&lt;table style=&quot;border-collapse: collapse; width: 100%; color: #000080;&quot;&gt; &lt;!-- Aplicando Azul Marinho em todo o
+conteúdo da tabela --&gt;
+&lt;thead style=&quot;width: 25%; border: 2px solid black;&quot;&gt;
+&lt;th style=&quot;width: 25%; border: 2px solid black;&quot;&gt;
+Diagrama de Casos de Uso
+&lt;/th&gt;
+&lt;/thead&gt;
+&lt;tbody style=&quot;width: 25%; border: 2px solid black;&quot;&gt;
+&lt;tr&gt;
+&lt;td colspan=&quot;2&quot; class=&quot;bold-title&quot;&gt;
+&lt;b&gt;DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)&lt;/b&gt;
+SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP e Sistema de compra de lanche-scl:
+O sistema inicia quando o cliente se aproxima do balcão e solicita um lanche que consta no cardápio. O caixa informa o
+valor. O cliente paga ao caixa o valor correspondente e aguarda a entrega. O caixa envia o pedido à cozinha que
+prepara o lanche e posteriormente entrega ao cliente chamando pelo seu nome.
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style=&quot;width: 25%; border: 2px solid black;&quot;&gt;
+&lt;img src=
+align=middle&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
