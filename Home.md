@@ -56,4 +56,4 @@ O sistema "Purivigor" engloba três atores principais: Usuário Purivigor, Admin
 
 Os Admins têm funções específicas, como gerenciar o catálogo de produtos e os pedidos. Já o Suporte Purivigor é responsável por receber relatos de problemas e oferecer assistência. Esses casos de uso delineiam as interações e funcionalidades disponíveis para cada ator no sistema "Purivigor".
 
-![Requisitos](https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg)
+![imagem ](https://github.com/Richardy001/ABEXII/blob/main/imagem.jpeg)
