@@ -38,10 +38,10 @@ Chapeco, 19.10.2023
 
 ### 2.2.1	Diagramas de casos de uso (Modelo UML de Casos de Uso)
 ```diff
-- Incluir todos os casos de uso que se pretende implementar em uma liberação. Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os casos de uso para um certo ator.
+- O Purivigor é um aplicativo intuitivo e prático que oferece uma variedade de produtos naturais, desde alimentos orgânicos até produtos de cuidados pessoais e bem-estar. Com uma interface amigável, os usuários podem navegar facilmente por diferentes categorias, encontrar informações detalhadas sobre os produtos e realizar compras de forma segura. Além disso, o app oferece avaliações de clientes, promoções exclusivas e opções de pagamento convenientes, proporcionando uma experiência completa e confiável para quem busca uma vida mais saudável e sustentável..
 ```
 
-<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<table style="border-collapse: collapse; width: 100%; color: #000080;">
     <thead style="width: 25%; border: 2px solid black;">
         <th style="width: 25%; border: 2px solid black;">
             Diagrama de Casos de Uso
@@ -51,8 +51,11 @@ Chapeco, 19.10.2023
         <tr>
             <td colspan="2" class="bold-title">
               <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
-SISTEMA DE COMPRA DE MATÉRIA PRIMA - SCMP e Sistema de compra de lanche-scl:
-O sistema inicia quando o cliente se aproxima do balcão e solicita um lanche que consta no cardápio. O caixa informa o valor. O cliente paga ao caixa o valor correspondente e aguarda a entrega.  O caixa envia o pedido à cozinha que prepara o lanche e posteriormente entrega ao cliente chamando pelo seu nome. 
+Sistema Purivigor:
+O sistema "Purivigor" engloba três atores principais: Usuário Purivigor, Admin Purivigor e Suporte Purivigor. Para o Usuário Purivigor, os casos de uso incluem cadastro, autenticação, busca e visualização de produtos, pagamento de encomendas e relato de problemas. Além disso, existem extensões como filtrar produtos por categoria, adicionar produtos ao carrinho, agendar entregas, realizar pagamentos de diferentes formas, rastrear pedidos e avaliar produtos.
+
+Os Admins têm funções específicas, como gerenciar o catálogo de produtos e os pedidos. Já o Suporte Purivigor é responsável por receber relatos de problemas e oferecer assistência. Esses casos de uso delineiam as interações e funcionalidades disponíveis para cada ator no sistema "Purivigor".
+
             </td>
         </tr>
         <tr>
@@ -62,5 +65,3 @@ O sistema inicia quando o cliente se aproxima do balcão e solicita um lanche qu
         </tr>
   </tbody>
 </table>
-
-https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg
