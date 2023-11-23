@@ -34,12 +34,12 @@ Alisson Souza Schreiner;
 Local e data: 
 Chapeco, 19.10.2023 
 
-## 2.2	Requisitos funcionais
+# 2.1	Resumo do Projeto:
 
-### 2.2.1	Resumo do Aplicativo
-```diff
 - O Purivigor é um aplicativo intuitivo e prático que oferece uma variedade de produtos naturais, desde alimentos orgânicos até produtos de cuidados pessoais e bem-estar. Com uma interface amigável, os usuários podem navegar facilmente por diferentes categorias, encontrar informações detalhadas sobre os produtos e realizar compras de forma segura. Além disso, o app oferece avaliações de clientes, promoções exclusivas e opções de pagamento convenientes, proporcionando uma experiência completa e confiável para quem busca uma vida mais saudável e sustentável..
-```
+
+# 2.2	Requisitos funcionais
+
 
 <table style="border-collapse: collapse; width: 100%; color: #000080;">
     <thead style="width: 25%; border: 2px solid black;">
