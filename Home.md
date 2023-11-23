@@ -16,10 +16,10 @@
 
 
 
-                 ABEX II
+                #  ABEX II
 
 
-Equipe (engenheiro e desenvolvedores):	
+## Equipe (engenheiro e desenvolvedores):	
 	
 Richardy Zaparolli; 
 
@@ -59,6 +59,6 @@ Os Admins têm funções específicas, como gerenciar o catálogo de produtos e 
 ![imagem ](https://github.com/Richardy001/ABEXII/blob/main/imagem.jpeg)
 
 
-### Codigo:
+## Codigo:
 
 ![codigo!](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-11-23%20193706.png)
