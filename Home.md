@@ -22,13 +22,13 @@
 Equipe (engenheiro e desenvolvedores):	
 	
 Richardy Zaparolli; 
-</tr>
+<tr>
 Guilherme Scherer dos Santos; 
-</tr>
+<tr>
 Jair Boschetti Júnior; 
-</tr>
+<tr>
 João Victor Tonello Figueiro; 
-</tr>
+<tr>
 Alisson Souza Schreiner; 
 
 
