@@ -21,11 +21,11 @@
 
 Equipe (engenheiro e desenvolvedores):	
 	
-Richardy Zaparolli; 
-Guilherme Scherer dos Santos; 
-Jair Boschetti Júnior;
-João Victor Tonello Figueiro
-Alisson Souza Schreiner 
+Richardy Zaparolli; </tr>
+Guilherme Scherer dos Santos; </tr>
+Jair Boschetti Júnior; </tr>
+João Victor Tonello Figueiro; </tr>
+Alisson Souza Schreiner; </tr>
 
 
 
