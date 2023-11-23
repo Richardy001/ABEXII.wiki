@@ -53,7 +53,7 @@ prepara o lanche e posteriormente entrega ao cliente chamando pelo seu nome.
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td style=&quot;width: 25%; border: 2px solid black;&quot;&gt;
-&lt;img src=
+&lt;img src=https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg
 align=middle&gt;
 &lt;/td&gt;
 &lt;/tr&gt;
