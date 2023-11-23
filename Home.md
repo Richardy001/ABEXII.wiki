@@ -60,7 +60,7 @@ Os Admins têm funções específicas, como gerenciar o catálogo de produtos e 
         </tr>
         <tr>
             <td style="width: 25%; border: 2px solid black;">
-                <https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg=true align=middle>
+                <img src="https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg" align="middle" alt="Imagem do repositório">
             </td>
         </tr>
   </tbody>
