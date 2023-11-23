@@ -1,4 +1,4 @@
-                              **_EM CONSTRUÇÃO_**
+                            **_EM CONSTRUÇÃO_**
 <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td>
@@ -56,12 +56,4 @@ O sistema "Purivigor" engloba três atores principais: Usuário Purivigor, Admin
 
 Os Admins têm funções específicas, como gerenciar o catálogo de produtos e os pedidos. Já o Suporte Purivigor é responsável por receber relatos de problemas e oferecer assistência. Esses casos de uso delineiam as interações e funcionalidades disponíveis para cada ator no sistema "Purivigor".
 
-            </td>
-        </tr>
-        <tr>
-            <td style="width: 25%; border: 2px solid black;">
-                <img src=https://github.com/radamesp7/UnoEngenharia-I-2023/blob/main/usecase.png?raw=true align=middle>
-            </td>
-        </tr>
-  </tbody>
-</table>
+![requisitos funcionais](https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg)  
