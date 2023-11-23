@@ -33,5 +33,14 @@ Alisson Souza Schreiner;
 
 Local e data: 
 Chapeco, 19.10.2023 
-
+ <tr>
+            <td>
+             <img
+          src=https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg
+             width="70"
+             height="85" />
+            </td>
+        </tr>
+        <tr>
+  </tbody> 
 https://github.com/Richardy001/ABEXII/blob/main/5af8d836-6adc-4f08-a0af-83eb8c495949.jpeg
