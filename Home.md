@@ -31,6 +31,8 @@ João Victor Tonello Figueiro;
 
 Alisson Souza Schreiner; 
 
+Local e data: 
+Chapeco, 19.10.2023 
 
 
 ## 2.2 Requisitos funcionais
@@ -38,9 +40,6 @@ Alisson Souza Schreiner;
 ```diff
 
 ```
-
-Local e data: 
-Chapeco, 19.10.2023 
 
 Introdução
 Projeto de software ABEXII
