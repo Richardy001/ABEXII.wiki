@@ -14,9 +14,9 @@
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ 
 # ESCOLA POLITÉCNICA
 
+              #  ABEX II
 
-
-                #  ABEX II
+ # Título: "Purivigor : Aplicativo de venda de produtos naturais e bem-estar"
 
 
 ## Equipe (engenheiro e desenvolvedores):	
