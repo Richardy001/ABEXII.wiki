@@ -53,19 +53,17 @@ Chapeco, 19.10.2023
               <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
 Descrição Textual
 
-Joana é uma jovem que se preocupa com sua saúde e bem-estar. Ela gosta de consumir produtos naturais, orgânicos e sustentáveis, mas nem sempre encontra esses produtos nas lojas próximas de sua casa. Um dia, ela descobre o aplicativo Purivigor, que oferece uma variedade de produtos naturais, desde alimentos até cosméticos. Ela decide baixar o app e se cadastrar, usando seu e-mail e senha.
+Havia um tempo em que Joana não estava totalmente consciente da importância de cuidar de sua saúde e bem-estar. Foi somente após uma consulta de rotina, na qual os exames apresentaram algumas alterações, que seu médico a aconselhou a iniciar uma jornada em direção a uma vida mais saudável. A recomendação incluía a prática regular de exercícios físicos e a adoção de uma dieta mais equilibrada, com produtos naturais e voltados para a saúde.
 
-Ao entrar no app, Joana se depara com uma interface amigável e intuitiva, que mostra as principais categorias de produtos, como frutas, verduras, grãos, laticínios, pães, bolos, doces, bebidas, suplementos, higiene, beleza e outros. Ela pode filtrar os produtos por categoria, promoção e valor, e também pode buscar por um produto específico usando a barra de pesquisa. Ela fica impressionada com a variedade e a qualidade dos produtos oferecidos pelo Purivigor, e decide fazer sua primeira compra.
+Determinada a seguir as orientações médicas, Joana começou sua busca por produtos naturais, voltados para academia e remédios naturais que pudessem impulsionar seu processo de cuidado pessoal. Essa busca, inicialmente desencadeada por uma necessidade de mudança em sua rotina, logo se transformou em uma jornada complexa e desafiadora.
 
-Ela escolhe alguns produtos que lhe interessam e os adiciona ao carrinho. Ela pode ver o valor total de sua compra e o frete, que é grátis para compras acima de R$ 100,00. Ela também pode agendar a entrega para o dia e horário de sua preferência, e escolher a forma de pagamento, que pode ser na entrega ou pelo aplicativo. Ela opta por pagar pelo aplicativo, usando seu cartão de crédito. Ela confirma sua compra e recebe um e-mail com os detalhes do pedido e o código de rastreamento.
+A primeira etapa desse desafio era a busca por esses produtos em lojas físicas. Joana percorria diversas delas, enfrentando obstáculos como estacionamento lotado, horários limitados e, muitas vezes, a decepção de encontrar um estoque limitado e preços pouco acessíveis. Essa experiência, longe de ser prática, tornava-se uma verdadeira batalha diária.
 
-No dia da entrega, Joana recebe seus produtos em sua casa, embalados com cuidado e higiene. Ela fica satisfeita com a rapidez e a qualidade do serviço, e decide avaliar os produtos que comprou pelo app. Ela dá notas e comentários para cada produto.
-Ela também recebe uma mensagem do Suporte Purivigor, agradecendo sua avaliação e oferecendo assistência caso ela tenha algum problema ou dúvida.
+Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os preços elevados desses produtos específicos. O orçamento apertado de Joana fazia com que ela precisasse encontrar promoções e ofertas especiais para tornar essa jornada mais sustentável financeiramente. Trocar de loja e pesquisar constantemente por descontos tornou-se uma rotina, muitas vezes acompanhada pelo sentimento de frustração diante dos preços inacessíveis.
 
-Joana se torna uma cliente fiel do Purivigor, e passa a fazer compras regulares pelo app. Ela também recomenda o app para seus amigos e familiares, que também se interessam pelos remédios e produtos naturais.
 ![imagem ](https://github.com/Richardy001/ABEXII/blob/main/imagem.jpeg)
 
 
 ## Codigo:
 
-![codigo](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-11-23%20193706.png)
+![codigo](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20193410.png)
