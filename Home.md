@@ -61,7 +61,7 @@ A primeira etapa desse desafio era a busca por esses produtos em lojas físicas.
 
 Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os preços elevados desses produtos específicos. O orçamento apertado de Joana fazia com que ela precisasse encontrar promoções e ofertas especiais para tornar essa jornada mais sustentável financeiramente. Trocar de loja e pesquisar constantemente por descontos tornou-se uma rotina, muitas vezes acompanhada pelo sentimento de frustração diante dos preços inacessíveis.
 
-![imagem ](https://github.com/Richardy001/ABEXII/blob/main/imagem.jpeg)
+![imagem ](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20194508.png)
 
 
 ## Codigo:
