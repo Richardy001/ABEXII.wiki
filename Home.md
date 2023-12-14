@@ -38,6 +38,18 @@ Chapeco, 19.10.2023
 
 - O Purivigor é um aplicativo intuitivo e prático que oferece uma variedade de produtos naturais, desde alimentos orgânicos até produtos de cuidados pessoais e bem-estar. Com uma interface amigável, os usuários podem navegar facilmente por diferentes categorias, encontrar informações detalhadas sobre os produtos e realizar compras de forma segura. Além disso, o app oferece avaliações de clientes, promoções exclusivas e opções de pagamento convenientes, proporcionando uma experiência completa e confiável para quem busca uma vida mais saudável e sustentável..
 
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wireframes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<div style="display: flex;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto1.png" style="width: 50%; height: auto;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto3.jpg" style="width: 50%; height: auto;">
+</div>
+<div style="display: flex;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto2.jpg" style="width: 50%; height: auto;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto4.jpg" style="width: 50%; height: auto;">
+</div>
+
+
 # 2.2	Requisitos funcionais:
 
 
@@ -50,6 +62,7 @@ Chapeco, 19.10.2023
     <tbody style="width: 25%; border: 2px solid black;">
         <tr>
             <td colspan="2" class="bold-title">
+
               <b>DESCRIÇÃO TEXTUAL DOS CASOS DE USO (Ver: 1.1.1 Descrição Textual.)</b>
 Descrição Textual
 
@@ -61,23 +74,12 @@ A primeira etapa desse desafio era a busca por esses produtos em lojas físicas.
 
 Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os preços elevados desses produtos específicos. O orçamento apertado de Joana fazia com que ela precisasse encontrar promoções e ofertas especiais para tornar essa jornada mais sustentável financeiramente. Trocar de loja e pesquisar constantemente por descontos tornou-se uma rotina, muitas vezes acompanhada pelo sentimento de frustração diante dos preços inacessíveis.
 
-![imagem ](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20194508.png)
-
-
 ## Codigo:
 
 ![codigo](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20193410.png)
 
-## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wireframes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+![imagem ](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20194508.png)
 
-<div style="display: flex;">
-  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto1.png" style="width: 50%; height: auto;">
-  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto3.jpg" style="width: 50%; height: auto;">
-</div>
-<div style="display: flex;">
-  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto2.jpg" style="width: 50%; height: auto;">
-  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto4.jpg" style="width: 50%; height: auto;">
-</div>
 
 ![](https://github.com/Richardy001/ABEXII/blob/main/Codigo%20diagrama%20de%20classes.png)
 
