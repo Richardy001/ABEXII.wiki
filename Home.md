@@ -71,9 +71,13 @@ Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os 
 
 <div style="display: flex;">
   <img src="https://github.com/Richardy001/ABEXII/blob/main/foto1.png" style="width: 50%; height: auto;">
-  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto2.jpg" style="width: 50%; height: auto;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto3.jpg" style="width: 50%; height: auto;">
 </div>
 <div style="display: flex;">
-  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto3.jpg" style="width: 50%; height: auto;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto2.jpg" style="width: 50%; height: auto;">
   <img src="https://github.com/Richardy001/ABEXII/blob/main/foto4.jpg" style="width: 50%; height: auto;">
 </div>
+
+![](https://github.com/Richardy001/ABEXII/blob/main/Codigo%20diagrama%20de%20classes.png)
+
+![](https://github.com/Richardy001/ABEXII/blob/main/diagrama%20de%20classe.jpg)
