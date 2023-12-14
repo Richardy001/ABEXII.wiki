@@ -84,3 +84,7 @@ Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os 
 ![](https://github.com/Richardy001/ABEXII/blob/main/Codigo%20diagrama%20de%20classes.png)
 
 ![](https://github.com/Richardy001/ABEXII/blob/main/diagrama%20de%20classe.jpg)
+
+## Estimativas de Custos:
+
+![estimativa de custos](https://github.com/Richardy001/ABEXII/blob/main/estimativa%20de%20custos.jpg)
