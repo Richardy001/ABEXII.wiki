@@ -67,3 +67,13 @@ Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os 
 ## Codigo:
 
 ![codigo](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20193410.png)
+
+
+<div style="display: flex;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto1.png" style="width: 50%; height: auto;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto2.jpg" style="width: 50%; height: auto;">
+</div>
+<div style="display: flex;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto3.jpg" style="width: 50%; height: auto;">
+  <img src="https://github.com/Richardy001/ABEXII/blob/main/foto4.jpg" style="width: 50%; height: auto;">
+</div>
