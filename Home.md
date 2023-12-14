@@ -87,4 +87,6 @@ Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os 
 
 ## Estimativas de Custos:
 
+![estimativa de tempo do projeto](https://github.com/Richardy001/ABEXII/blob/main/calculo%20de%20tempo.jpg)
+
 ![estimativa de custos](https://github.com/Richardy001/ABEXII/blob/main/estimativa%20de%20custos.jpg)
