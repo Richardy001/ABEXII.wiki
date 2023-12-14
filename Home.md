@@ -68,6 +68,7 @@ Um dos aspectos mais dolorosos dessa busca era a constante preocupação com os 
 
 ![codigo](https://github.com/Richardy001/ABEXII/blob/main/Captura%20de%20tela%202023-12-07%20193410.png)
 
+## &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wireframes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <div style="display: flex;">
   <img src="https://github.com/Richardy001/ABEXII/blob/main/foto1.png" style="width: 50%; height: auto;">
